@@ -1,0 +1,35 @@
+body {
+    font-family: Arial;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+.container {
+    margin-top: 50px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    cursor: pointer;
+    background-color:green;
+    color:white;
+    border:none;
+    border-radius:5px;
+}
+
+h1{
+    color:blue;
+}
+
+@media(max-width:768px) {
+
+    body {
+        background-color: lightblue;
+    }
+
+    button {
+        width: 90%;
+    }
+
+}

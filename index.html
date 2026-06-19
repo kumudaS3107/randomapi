@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 3</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Interactive Quiz</h1>
+
+        <p>What does HTML stand for?</p>
+
+        <button onclick="checkAnswer('a')">
+            Hyper Text Markup Language
+        </button>
+
+        <button onclick="checkAnswer('b')">
+            High Transfer Machine Language
+        </button>
+
+        <h2 id="result"></h2>
+
+        <hr>
+
+        <h1>Random Joke API</h1>
+
+        <button onclick="getJoke()">
+            Get Joke
+        </button>
+
+        <p id="joke"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
